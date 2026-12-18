@@ -1,0 +1,146 @@
+
+/* EDGE GUARD DASHBOARD */
+
+body {
+    background-color: #0b1220;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #38bdf8;
+    font-size: 36px;
+}
+
+h2 {
+    color: #cbd5e1;
+}
+
+h3 {
+    color: #38bdf8;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+    align-items: stretch;
+}
+
+.graph-card {
+    grid-column: span 2;
+}
+}
+
+.card {
+    background-color: #17243a;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263b59;
+}
+
+.card p {
+    font-size: 22px;
+    color: #22c55e;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #17243a;
+    padding: 15px 25px;
+    border-radius: 12px;
+}
+
+.navbar h1 {
+    margin: 0;
+}
+
+.navbar p {
+    color: #38bdf8;
+}
+
+.health {
+    font-size: 40px;
+    color: #22c55e;
+    margin-bottom: 5px;
+}
+
+.card h3 {
+    color: #38bdf8;
+}
+#vibrationChart {
+    width: 100% !important;
+    height: 300px !important;
+}
+.progress {
+    width: 100%;
+    height: 12px;
+    background-color: #263b59;
+    border-radius: 10px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 95%;
+    height: 100%;
+    background-color: #22c55e;
+    border-radius: 10px;
+}
+#sensorStatus {
+    color: orange;
+    font-weight: bold;
+    font-size: 14px;
+}
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .graph-card {
+        grid-column: span 1;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .health {
+        font-size: 32px;
+    }
+}
+.card {
+    transition: transform 0.3s ease, border 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border: 1px solid #38bdf8;
+}
+
+.graph-card {
+    transition: border 0.3s ease;
+}
+
+.graph-card:hover {
+    border: 1px solid #38bdf8;
+}
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: #94a3b8;
+    border-top: 1px solid #263b59;
+    font-size: 14px;
+}

@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>EDGE GUARD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="navbar">
+    <h1>EDGE GUARD</h1>
+    <div>
+        <p>Industrial Monitoring System | 🟢 System Online</p>
+        <p id="dateTime"></p>
+       <p id="sensorStatus">Sensor: Simulation Mode</p>
+    </div>
+</div>
+    <h2>Industrial Motor Monitoring System</h2>
+
+    <div class="dashboard">
+
+       
+
+
+       <div class="card">
+    <h3>Motor Status</h3>
+    <h2 id="motorStatus" class="health">RUNNING</h2>
+    <p id="motorStatusText">Motor is operating normally</p>
+</div>
+
+       <div class="card">
+    <h3>Vibration Level</h3>
+    <h2 class="health" id="vibration">12 mm/s</h2>
+    <p id="vibrationStatus">Normal Vibration</p>
+</div>
+
+        <div class="card">
+    <h3>Temperature</h3>
+    <h2 class="health" id="temperature">35 °C</h2>
+    <p id="temperatureStatus">Normal Temperature</p>
+</div>
+<div class="graph-card">
+
+    <h2>Vibration Monitoring</h2>
+
+    <canvas id="vibrationChart"></canvas>
+
+</div>
+
+
+        
+<div class="card">
+   <h3>Current Machine Health</h3>
+    <h2 class="health" id="machineHealth">95/100</h2>
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+    <p>Overall Machine Health</p>
+ </div>
+    <div class="card">
+    <h3>AI Motor Fault Detection</h3>
+    <h2 id="faultStatus" class="health">NORMAL</h2>
+    <p id="motorCondition">Motor Condition: Healthy</p>
+    <p id="alertMessage">No faults detected</p>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+    <h3>Motor Fault Prediction</h3>
+    <h2 id="predictionStatus" class="health">Analysing...</h2>
+    <p id="predictionMessage">Waiting for vibration readings</p>
+</div>
+<div class="card">
+    <h3>Alert History</h3>
+    <button onclick="clearAlerts()">Clear Alerts</button>
+    <ul id="alertHistory">
+        <li>System started successfully</li>
+    </ul>
+</div>
+<div class="card">
+    <h3>RMS Live Vibration</h3>
+    <h2 id="rmsValue" class="health">0.00</h2>
+    <p>RMS Vibration Reading</p>
+</div>
+
+<div class="card">
+    <h3>Combined RMS (X, Y, Z)</h3>
+    <h2 id="combinedRMS" class="health">0.00</h2>
+    <p>Combined Axis Vibration</p>
+</div>
+<div class="card">
+    <h3>Peak Amplitude</h3>
+    <h2 id="peakValue" class="health">0.00</h2>
+    <p>Maximum Vibration Reading</p>
+</div>
+<div class="card">
+    <h3>Monitoring Controls</h3>
+    <button onclick="startMonitoring()">Start</button>
+    <button onclick="stopMonitoring()">Stop</button>
+    <button onclick="resetMonitoring()">Reset</button>
+    <button onclick="testHealthy()">Test Healthy</button>
+<button onclick="testWarning()">Test Warning</button>
+<button onclick="testCritical()">Test Critical</button>
+    <p id="monitorStatus">Monitoring: Running</p>
+</div>
+ <div class="card">
+    <h3>3-Axis Vibration Analysis</h3>
+
+    <p>X Axis: <span id="xAxis">0.00</span></p>
+    <p>Y Axis: <span id="yAxis">0.00</span></p>
+    <p>Z Axis: <span id="zAxis">0.00</span></p>
+
+</div>
+<div class="graph-card">
+    <h2>3-Axis Vibration Analysis Graph</h2>
+    <canvas id="axisChart"></canvas>
+</div>
+
+
+   
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+<footer>
+    <p>EDGE GUARD | Industrial Motor Monitoring System</p>
+    <p>BE CSE - IoT Project | 2026</p>
+</footer>
+</html>
